@@ -1,4 +1,5 @@
 # Remember the list
 ## General
-* App * NavBar
+* App 
+  * * NavBar
 MainPage
