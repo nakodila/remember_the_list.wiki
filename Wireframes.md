@@ -1,1 +1,3 @@
-[[remember_the_list/app/assets/images/00_home_page.png]]
+[[https://github.com/nakodila/remember_the_list/blob/master/app/assets/images/00_home_page.png|alt=home_page]]
+[[https://github.com/nakodila/remember_the_list/blob/master/app/assets/images/01_sign_up_page.png|alt=sign_up]]
+[[https://github.com/nakodila/remember_the_list/blob/master/app/assets/images/02_session.png|alt=session]][[https://github.com/nakodila/remember_the_list/blob/master/app/assets/images/04_list_task_mainp-age.png|alt=main_task]][[https://github.com/nakodila/remember_the_list/blob/master/app/assets/images/05_new_list.png|alt=new_list]][[https://github.com/nakodila/remember_the_list/blob/master/app/assets/images/06_add_subtask.png|alt=add_subtask]][[https://github.com/nakodila/remember_the_list/blob/master/app/assets/images/07_menu_pop_up.png|alt=menu_pop_up]]
