@@ -1,0 +1,1 @@
+[[remember_the_list/app/assets/images/00_home_page.png]]
