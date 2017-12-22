@@ -7,26 +7,28 @@
         t.index ["author_id"], name: "index_lists_on_author_id"
      end
 
-     create_table "subtasks", force: :cascade do |t|
-        t.string "body"
-        t.integer "author_id"
-        t.integer "task_id"
-        t.boolean "done"
-        t.datetime "created_at", null: false
-        t.datetime "updated_at", null: false
-        t.index ["author_id"], name: "index_subtasks_on_author_id"
-        t.index ["task_id"], name: "index_subtasks_on_task_id"
-     end
 
      create_table "tasks", force: :cascade do |t|
         t.string "body", null: false
         t.integer "author_id", null: false
         t.integer "list_id", null: false
+        t.integer "task_id"
         t.boolean "done", null: false
         t.datetime "created_at", null: false
         t.datetime "updated_at", null: false
         t.index ["author_id"], name: "index_tasks_on_author_id"
         t.index ["list_id"], name: "index_tasks_on_list_id"
+        t.index ["task_id"], name: "index_tasks_on_task_id"
+     end
+
+     create_table "notes", force: :cascade do |t|
+        t.string "body", null: false
+        t.integer "author_id", null: false
+        t.integer "task_id", null:false
+        t.datetime "created_at", null: false
+        t.datetime "updated_at", null: false
+        t.index ["author_id"], name: "index_notes_on_author_id"
+        t.index ["task_id"], name: "index_notes_on_task_id"
      end
 
      create_table "users", force: :cascade do |t|
