@@ -23,14 +23,14 @@
 
 ### tasks
 
-    GET /api/lists/:list_id/tasks/ - returns tasks of a list
-    GET /api/lists/:list_id/tasks/:task_id - returns a specific task
+    GET /api/lists/:list_id/tasks/ - returns the tasks of a list
+    GET /api/tasks/:task_id - returns a specific task
     POST /api/lists/:list_id/task - create a new task
-    PATCH /api/lists/:list_id/tasks/:task_id - edits a task
-    DELETE /api/lists/:list_id/tasks/:task_id - delete the task
+    PATCH /api/tasks/:task_id - edits a task
+    DELETE /api/tasks/:task_id - delete the task
 
 ### notes
 
-    POST /api/lists/:list_id/tasks/:task_id/note - create a new note
-    PATCH /api/lists/:list_id/tasks/:task_id/note/:note_id - edit a note
-    DELETE /api/lists/:list_id/tasks/:task_id/note/:note_id - delete a note
+    POST /api/tasks/:task_id/note - create a new note
+    PATCH /api/note/:note_id - edit a note
+    DELETE /api/note/:note_id - delete a note
