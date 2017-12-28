@@ -19,35 +19,40 @@
             id: 2,
             body: "Don'forget to do the homework",
             author_id: 11,
-            subtasks: [1, 2, 7]
+            subtasks: [1, 2, 7],
+            notes: [1, 5],
             done: false
           },
           34: {
             id: 34,
             body: "Buy milk!",
             author_id: 11,
-            subtasks: null
+            subtasks: null,
+            notes: null,
             done: false
           },
           1: {
             id: 1,
             body: "Study for Assessment",
             author_id: 11,
-            subtasks: [9, 45]
+            subtasks: [9, 45],
+            notes: null,
             done: false
           }
          },
-        subtasks: {
-           9: {
-            id: 9,
+        notes: {
+           1: {
+            id: 1,
             body: "Review React",
             author_id: 11,
+            task_id: 2,
             done: false
            }, 
-           45: {
-             id: 45,
+           5: {
+             id: 5,
              body: "Review Redux",
              author_id: 11,
+             task_id: 2,
              done: false
             }
            },
