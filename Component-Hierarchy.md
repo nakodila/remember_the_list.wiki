@@ -27,10 +27,11 @@
 ## New Task 
 * NewTaskContainer
   * NewTaskForm
-  *NewCommentForm
+  * NewCommentForm
 
 ## Menu Pop Up Bar
 * MenuContainer
   * MenuLinks
+
 
 
