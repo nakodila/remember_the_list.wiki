@@ -12,13 +12,13 @@
         t.string "body", null: false
         t.integer "author_id", null: false
         t.integer "list_id", null: false
-        t.integer "task_id"
+        t.integer "parent_task_id"
         t.boolean "done", null: false
         t.datetime "created_at", null: false
         t.datetime "updated_at", null: false
         t.index ["author_id"], name: "index_tasks_on_author_id"
         t.index ["list_id"], name: "index_tasks_on_list_id"
-        t.index ["task_id"], name: "index_tasks_on_task_id"
+        t.index ["parent_task_id"], name: "index_tasks_on_task_id"
      end
 
      create_table "notes", force: :cascade do |t|
