@@ -1,7 +1,6 @@
     create_table "lists", force: :cascade do |t|
         t.string "title", null: false
         t.integer "author_id", null: false
-        t.boolean "done", null: false
         t.datetime "created_at", null: false
         t.datetime "updated_at", null: false
         t.index ["author_id"], name: "index_lists_on_author_id"
